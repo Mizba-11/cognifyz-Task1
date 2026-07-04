@@ -1,0 +1,18 @@
+{
+  "name": "cyber-blue-portal",
+  "version": "1.0.0",
+  "description": "Cyber Blue Portal using Node.js and Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Mizba",
+  "license": "ISC",
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}

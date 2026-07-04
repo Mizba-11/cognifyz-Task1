@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Blue Portal</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="grid"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>Cyber Blue Portal</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/register">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <!-- Left Side -->
+        <div class="hero-content">
+
+            <h1>WELCOME TO<br>CYBER BLUE PORTAL</h1>
+
+            <p>
+                Modern Student Registration System built with
+                Node.js, Express and EJS. Secure and Professional Platform.
+            </p>
+
+            <div class="buttons">
+                <a href="/register" class="btn">Get Started</a>
+                <a href="#" class="btn2">Learn More</a>
+            </div>
+
+            <!-- Platform Stats -->
+            <div class="stats-box">
+
+                <h2>Platform Stats</h2>
+
+                <div class="stats">
+
+                    <div class="card">
+                        <h1>100%</h1>
+                        <p>Secure</p>
+                    </div>
+
+                    <div class="card">
+                        <h1>24/7</h1>
+                        <p>Support</p>
+                    </div>
+
+                    <div class="card">
+                        <h1>50+</h1>
+                        <p>Courses</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+        <div class="register-box">
+
+            <h2>Create Account</h2>
+
+            <form action="/register" method="POST">
+
+                <input type="text"
+                       name="fullname"
+                       placeholder="Full Name"
+                       required>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Email Address"
+                       required>
+
+                <select name="course" class="input-box" required>
+
+                    <option value="">Select Course</option>
+                    <option value="Full Stack Development">Full Stack Development</option>
+                    <option value="Data Science">Data Science</option>
+                    <option value="Python Development">Python Development</option>
+                    <option value="Cyber Security">Cyber Security</option>
+                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+
+                </select>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

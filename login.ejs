@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Cyber Blue Portal</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="grid"></div>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">
+        <h1>Cyber Blue Portal</h1>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/register">Register</a></li>
+        <li><a href="/login">Login</a></li>
+    </ul>
+
+</nav>
+
+<!-- Login Section -->
+
+<section class="form-section">
+
+    <div class="form-card">
+
+        <h1>Welcome Back</h1>
+
+        <p>Login to continue</p>
+
+        <form action="/login" method="POST">
+
+        <input type="text" name="fullname" placeholder="Full Name" required>
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<select name="course" required>
+    <option value="">Select Course</option>
+    <option>Full Stack Development</option>
+    <option>Data Science</option>
+    <option>Python Development</option>
+    <option>Java Development</option>
+    <option>Artificial Intelligence</option>
+    <option>Machine Learning</option>
+    <option>Cyber Security</option>
+    <option>Cloud Computing</option>
+    <option>Web Development</option>
+    <option>DevOps</option>
+</select>
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <div class="bottom-link">
+            Don't have an account?
+            <a href="/register">Register</a>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
